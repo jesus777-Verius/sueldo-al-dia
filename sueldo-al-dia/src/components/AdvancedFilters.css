@@ -1,0 +1,139 @@
+.advanced-filters {
+  margin-bottom: 1rem;
+}
+
+.advanced-filters-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border: 1px solid #ffedd5;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #431407;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.advanced-filters-toggle:hover {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.advanced-filters-toggle .material-symbols-outlined {
+  font-size: 1.3rem;
+  color: #f97316;
+}
+
+.filter-badge {
+  margin-left: auto;
+  background: #f97316;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 12px;
+  min-width: 20px;
+  text-align: center;
+}
+
+.advanced-filters-panel {
+  background: #fff;
+  border: 1px solid #ffedd5;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 0.5rem;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.filter-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #78716c;
+}
+
+.filter-field input,
+.filter-field select {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #e7e5e4;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #44403c;
+  background: #fff;
+  transition: all 0.2s;
+}
+
+.filter-field input:focus,
+.filter-field select:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.filter-field input::placeholder {
+  color: #a8a29e;
+}
+
+.filters-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #ffedd5;
+}
+
+.filters-summary {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #78716c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .filters-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+  
+  .filters-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .filters-summary {
+    text-align: center;
+  }
+}

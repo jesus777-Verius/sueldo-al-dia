@@ -1,0 +1,278 @@
+/* ════════════════════════════════════════════
+   PAYMENT METHOD CONFIG COMPONENT
+   ════════════════════════════════════════════ */
+
+.payment-method-card {
+  background: var(--white, #ffffff);
+  border-radius: 20px;
+  padding: 24px;
+  border: 2px solid #ffedd5;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.payment-header h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #431407;
+  margin: 0;
+}
+
+.payment-header h3 .material-symbols-outlined {
+  font-size: 24px;
+  color: #f97316;
+}
+
+.btn-edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #f97316;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-edit:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+.btn-edit .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-cancel,
+.btn-save {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-cancel {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background: #e2e8f0;
+}
+
+.btn-save {
+  background: #10b981;
+  color: white;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: #059669;
+}
+
+.btn-save:disabled,
+.btn-cancel:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-save .material-symbols-outlined {
+  font-size: 18px;
+}
+
+/* Formulario */
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #9a3412;
+}
+
+.form-field label .material-symbols-outlined {
+  font-size: 20px;
+  color: #f97316;
+}
+
+.form-field input,
+.form-field select {
+  padding: 12px 16px;
+  border: 2px solid #fed7aa;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #431407;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+}
+
+.form-field select {
+  cursor: pointer;
+}
+
+/* Información del método de pago */
+.payment-info {
+  margin-top: 10px;
+}
+
+.payment-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payment-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border-radius: 12px;
+  border: 1px solid #fde68a;
+}
+
+.payment-item .material-symbols-outlined {
+  font-size: 24px;
+  color: #f97316;
+  flex-shrink: 0;
+}
+
+.payment-item > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.item-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #b45309;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.item-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #431407;
+  margin: 0;
+}
+
+/* Alertas */
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.alert .material-symbols-outlined {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1.5px solid #fee2e2;
+}
+
+.alert-error .material-symbols-outlined {
+  color: #dc2626;
+}
+
+.alert-success {
+  background: #f0fdf4;
+  color: #065f46;
+  border: 1.5px solid #d1fae5;
+}
+
+.alert-success .material-symbols-outlined {
+  color: #10b981;
+}
+
+.alert-warning {
+  background: #fef3c7;
+  color: #78350f;
+  border: 1.5px solid #fde68a;
+}
+
+.alert-warning .material-symbols-outlined {
+  color: #d97706;
+}
+
+.alert-warning strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.alert-warning p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .payment-method-card {
+    padding: 20px 18px;
+  }
+
+  .payment-header h3 {
+    font-size: 1rem;
+  }
+
+  .btn-edit,
+  .btn-cancel,
+  .btn-save {
+    font-size: 0.8rem;
+    padding: 7px 14px;
+  }
+}

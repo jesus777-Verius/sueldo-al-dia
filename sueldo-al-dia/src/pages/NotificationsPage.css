@@ -1,0 +1,71 @@
+/* ════════════════════════════════════════════
+   NOTIFICATIONS PAGE
+   ════════════════════════════════════════════ */
+
+.notifications-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff7ed 0%, #ffedd5 100%);
+}
+
+.notif-page-header {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: white;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.25);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-btn {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+.back-btn .material-symbols-outlined {
+  font-size: 24px;
+}
+
+.notif-page-header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  flex: 1;
+}
+
+.notif-page-content {
+  padding: 20px;
+}
+
+@media (max-width: 640px) {
+  .notif-page-header {
+    padding: 14px 16px;
+  }
+
+  .notif-page-header h1 {
+    font-size: 1.1rem;
+  }
+
+  .notif-page-content {
+    padding: 16px;
+  }
+}

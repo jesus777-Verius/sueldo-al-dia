@@ -1,0 +1,202 @@
+.biometric-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+  padding: 20px;
+}
+
+.biometric-login-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  max-width: 450px;
+  width: 100%;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.logo .material-symbols-outlined {
+  font-size: 48px;
+  color: white;
+}
+
+.login-header h1 {
+  font-size: 1.8rem;
+  color: #431407;
+  margin: 0 0 8px 0;
+}
+
+.login-header p {
+  color: #78350f;
+  margin: 0;
+}
+
+.alert-error {
+  background: #fee2e2;
+  border: 2px solid #fca5a5;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.alert-error .material-symbols-outlined {
+  color: #dc2626;
+  font-size: 24px;
+}
+
+.alert-error p {
+  color: #991b1b;
+  margin: 0;
+  flex: 1;
+}
+
+.login-form {
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #9a3412;
+  margin-bottom: 8px;
+}
+
+.form-group label .material-symbols-outlined {
+  font-size: 20px;
+  color: #f97316;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #fed7aa;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #431407;
+  transition: all 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+}
+
+.form-group input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-biometric-login,
+.btn-back {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.btn-biometric-login {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: white;
+}
+
+.btn-biometric-login:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.3);
+}
+
+.btn-biometric-login .material-symbols-outlined {
+  font-size: 28px;
+}
+
+.btn-back {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-back:hover:not(:disabled) {
+  background: #e2e8f0;
+}
+
+.btn-biometric-login:disabled,
+.btn-back:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.biometric-info {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 24px;
+  border-top: 2px solid #ffedd5;
+}
+
+.info-item {
+  text-align: center;
+}
+
+.info-item .material-symbols-outlined {
+  font-size: 32px;
+  color: #f97316;
+  margin-bottom: 8px;
+}
+
+.info-item p {
+  font-size: 0.8rem;
+  color: #9a3412;
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .biometric-login-card {
+    padding: 30px 24px;
+  }
+
+  .login-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .biometric-info {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
